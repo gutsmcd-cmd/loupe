@@ -15,7 +15,7 @@ type Caps = MediaTrackCapabilities & {
   focusMode?: string[]
 }
 
-let lang: Lang = 'ja'
+let lang: Lang = 'en'
 let t: Dict = dict.ja
 let view = 0 // 0 normal, 1 high contrast, 2 inverted
 
